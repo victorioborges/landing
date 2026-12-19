@@ -1,0 +1,18 @@
+.footer {
+  height: 200px;
+  background-color: #2C2B2B;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+}
+
+.links {
+  list-style: none;
+  display: inline;
+}
+
+.footer p i {
+  color: red;
+}
